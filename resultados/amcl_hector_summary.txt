@@ -1,0 +1,13 @@
+Config: amcl_hector
+Amostras pareadas: 414
+Duracao: 89.3 s
+Comprimento da trajetoria (GT): 33.43 m
+RMSE de posicao: 0.3392 m
+Erro medio de posicao: 0.3085 m
+Erro maximo de posicao: 0.5825 m
+Erro final de posicao: 0.4268 m
+Percentil 95 do erro (estabilidade): 0.5125 m
+Desvio-padrao do erro (estabilidade): 0.1411 m
+RMSE de orientacao: 4.273 deg
+Erro final de orientacao: 7.835 deg
+Alinhamento de origem: True

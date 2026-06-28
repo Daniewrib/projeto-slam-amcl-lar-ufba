@@ -1,0 +1,13 @@
+Config: amcl_gmapping
+Amostras pareadas: 434
+Duracao: 101.0 s
+Comprimento da trajetoria (GT): 35.14 m
+RMSE de posicao: 0.3279 m
+Erro medio de posicao: 0.2870 m
+Erro maximo de posicao: 0.5913 m
+Erro final de posicao: 0.1975 m
+Percentil 95 do erro (estabilidade): 0.5291 m
+Desvio-padrao do erro (estabilidade): 0.1585 m
+RMSE de orientacao: 3.229 deg
+Erro final de orientacao: 1.530 deg
+Alinhamento de origem: True
